@@ -1,0 +1,772 @@
+[
+  {
+    "id": 1,
+    "category": "ইলেকট্রনিক্স",
+    "name": "TWS ব্লুটুথ ইয়ারবাড",
+    "price": 690,
+    "description": "কল, গান ও দৈনন্দিন যাতায়াতে ব্যবহারের জন্য কমপ্যাক্ট ওয়্যারলেস ইয়ারবাড। কেনার আগে ফোনের Bluetooth compatibility দেখে নিন।",
+    "image": "https://images.pexels.com/photos/3945667/pexels-photo-3945667.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🎧",
+    "details": [
+      "ওয়্যারলেস Bluetooth সংযোগ",
+      "চার্জিং কেসসহ",
+      "Android ও iPhone-এ ব্যবহারযোগ্য"
+    ]
+  },
+  {
+    "id": 2,
+    "category": "ইলেকট্রনিক্স",
+    "name": "স্মার্ট ওয়াচ",
+    "price": 990,
+    "description": "সময় দেখার পাশাপাশি দৈনন্দিন activity ও notification দেখার জন্য বাজেট-ফ্রেন্ডলি স্মার্ট ওয়াচ। ফিচার মডেলভেদে আলাদা হতে পারে।",
+    "image": "https://images.pexels.com/photos/5081398/pexels-photo-5081398.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "⌚",
+    "details": [
+      "ডিজিটাল ডিসপ্লে",
+      "দৈনন্দিন ব্যবহারের জন্য",
+      "ফোনের সঙ্গে সংযোগের সুবিধা"
+    ]
+  },
+  {
+    "id": 3,
+    "category": "ইলেকট্রনিক্স",
+    "name": "১০,০০০mAh পাওয়ার ব্যাংক",
+    "price": 999,
+    "description": "বাইরে থাকলে ফোনে বাড়তি চার্জ রাখার একটি ব্যবহারিক সমাধান। কেনার আগে পোর্ট ও চার্জিং compatibility মিলিয়ে নিন।",
+    "image": "https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🔋",
+    "details": [
+      "১০,০০০mAh ক্যাটাগরির মডেল",
+      "USB চার্জিং পোর্ট",
+      "ভ্রমণ ও দৈনন্দিন ব্যবহারে সুবিধাজনক"
+    ]
+  },
+  {
+    "id": 4,
+    "category": "ইলেকট্রনিক্স",
+    "name": "মিনি ব্লুটুথ স্পিকার",
+    "price": 650,
+    "description": "ঘরে, ছাদে বা ছোট আড্ডায় গান শোনার জন্য সহজে বহনযোগ্য স্পিকার। সাউন্ড ও ব্যাটারি পারফরম্যান্স মডেলভেদে ভিন্ন হতে পারে।",
+    "image": "https://images.pexels.com/photos/4219861/pexels-photo-4219861.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🔊",
+    "details": [
+      "Bluetooth সংযোগ",
+      "কমপ্যাক্ট ডিজাইন",
+      "সহজে বহন করা যায়"
+    ]
+  },
+  {
+    "id": 5,
+    "category": "ইলেকট্রনিক্স",
+    "name": "ওয়্যার্ড গেমিং মাউস",
+    "price": 450,
+    "description": "কম্পিউটারে কাজ ও casual gaming-এর জন্য আরামদায়ক গ্রিপের wired mouse।",
+    "image": "https://images.pexels.com/photos/163100/pexels-photo-163100.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🖱️",
+    "details": [
+      "USB সংযোগ",
+      "সহজ plug-and-play ব্যবহার",
+      "ডেস্কটপ ও ল্যাপটপে ব্যবহারযোগ্য"
+    ]
+  },
+  {
+    "id": 6,
+    "category": "ইলেকট্রনিক্স",
+    "name": "ওয়্যারলেস কিবোর্ড-মাউস সেট",
+    "price": 890,
+    "description": "পড়াশোনা, অফিসের কাজ ও ঘরের ডেস্ক সেটআপ গুছিয়ে রাখতে কিবোর্ড-মাউস কম্বো।",
+    "image": "https://images.pexels.com/photos/4792728/pexels-photo-4792728.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "⌨️",
+    "details": [
+      "কিবোর্ড ও মাউস একসঙ্গে",
+      "ওয়্যারলেস ব্যবহার",
+      "কম জায়গায় ডেস্ক সেটআপ"
+    ]
+  },
+  {
+    "id": 7,
+    "category": "ইলেকট্রনিক্স",
+    "name": "USB ওয়েবক্যাম",
+    "price": 850,
+    "description": "অনলাইন ক্লাস, মিটিং ও ভিডিও কলের জন্য সাধারণ USB ওয়েবক্যাম। কেনার আগে আপনার কম্পিউটারের সঙ্গে compatibility যাচাই করুন।",
+    "image": "https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "📷",
+    "details": [
+      "USB সংযোগ",
+      "ভিডিও কলের জন্য উপযোগী",
+      "ল্যাপটপ ও ডেস্কটপে ব্যবহারযোগ্য"
+    ]
+  },
+  {
+    "id": 8,
+    "category": "ইলেকট্রনিক্স",
+    "name": "Type-C চার্জার অ্যাডাপ্টার",
+    "price": 450,
+    "description": "Type-C সমর্থিত ফোন ও গ্যাজেট চার্জ করার জন্য দৈনন্দিন চার্জার অ্যাডাপ্টার। ডিভাইসের প্রয়োজনীয় wattage মিলিয়ে নিন।",
+    "image": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🔌",
+    "details": [
+      "Type-C চার্জিং সমর্থন",
+      "কমপ্যাক্ট আকার",
+      "ডিভাইস অনুযায়ী wattage যাচাই করুন"
+    ]
+  },
+  {
+    "id": 9,
+    "category": "ইলেকট্রনিক্স",
+    "name": "ফোল্ডেবল ল্যাপটপ স্ট্যান্ড",
+    "price": 650,
+    "description": "পড়াশোনা বা কাজের সময় ল্যাপটপের অবস্থান কিছুটা উঁচু করে ডেস্ক গুছিয়ে রাখতে সাহায্য করে।",
+    "image": "https://images.pexels.com/photos/4482900/pexels-photo-4482900.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "💻",
+    "details": [
+      "ভাঁজ করে রাখা যায়",
+      "ডেস্কে জায়গা বাঁচায়",
+      "বিভিন্ন ল্যাপটপে ব্যবহারের আগে মাপ মিলিয়ে নিন"
+    ]
+  },
+  {
+    "id": 10,
+    "category": "ইলেকট্রনিক্স",
+    "name": "LED রিং লাইট",
+    "price": 450,
+    "description": "ভিডিও কল, অনলাইন ক্লাস বা মোবাইলে কনটেন্ট তৈরির সময় সামনে থেকে আলো দিতে কাজে লাগে।",
+    "image": "https://images.pexels.com/photos/4498482/pexels-photo-4498482.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "💡",
+    "details": [
+      "LED আলো",
+      "মোবাইল কনটেন্ট তৈরিতে সহায়ক",
+      "স্ট্যান্ড/হোল্ডার মডেলভেদে আলাদা"
+    ]
+  },
+  {
+    "id": 11,
+    "category": "ইলেকট্রনিক্স",
+    "name": "অ্যাডজাস্টেবল ফোন স্ট্যান্ড",
+    "price": 220,
+    "description": "ভিডিও দেখা, অনলাইন ক্লাস বা ডেস্কে ফোন রেখে কাজ করার জন্য ছোট ও ব্যবহারিক স্ট্যান্ড।",
+    "image": "https://images.pexels.com/photos/3825581/pexels-photo-3825581.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "📱",
+    "details": [
+      "অ্যাঙ্গেল সমন্বয়ের সুবিধা",
+      "টেবিলে ব্যবহারযোগ্য",
+      "বহন করা সহজ"
+    ]
+  },
+  {
+    "id": 12,
+    "category": "ফ্যাশন",
+    "name": "কটন ক্যাজুয়াল টি-শার্ট",
+    "price": 350,
+    "description": "বাংলাদেশের গরম ও দৈনন্দিন ব্যবহারের কথা মাথায় রেখে বেছে নেওয়া সাধারণ কটন ক্যাজুয়াল টি-শার্ট। অর্ডারের আগে সাইজ দেখে নিন।",
+    "image": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "👕",
+    "details": [
+      "ক্যাজুয়াল ডিজাইন",
+      "একাধিক সাইজের অপশন থাকতে পারে",
+      "রঙ ও সাইজ স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 13,
+    "category": "ফ্যাশন",
+    "name": "পোলো টি-শার্ট",
+    "price": 450,
+    "description": "ক্যাজুয়াল আউটিং বা দৈনন্দিন পরার জন্য পরিপাটি পোলো টি-শার্ট। সঠিক ফিটের জন্য সাইজ চার্ট মিলিয়ে নিন।",
+    "image": "https://images.pexels.com/photos/934070/pexels-photo-934070.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "👔",
+    "details": [
+      "পোলো কলার ডিজাইন",
+      "দৈনন্দিন ব্যবহারের উপযোগী",
+      "সাইজ স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 14,
+    "category": "ফ্যাশন",
+    "name": "ডেনিম জ্যাকেট",
+    "price": 1250,
+    "description": "ক্যাজুয়াল পোশাকের সঙ্গে মানানসই ডেনিম জ্যাকেট। আবহাওয়া ও পছন্দ অনুযায়ী সাইজ বেছে নিন।",
+    "image": "https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧥",
+    "details": [
+      "ক্যাজুয়াল আউটারওয়্যার",
+      "জিন্স ও টি-শার্টের সঙ্গে মানায়",
+      "সাইজ যাচাই করে অর্ডার করুন"
+    ]
+  },
+  {
+    "id": 15,
+    "category": "ফ্যাশন",
+    "name": "ক্যাজুয়াল স্নিকার্স",
+    "price": 1350,
+    "description": "প্রতিদিনের চলাফেরা ও ক্যাজুয়াল পোশাকের সঙ্গে পরার জন্য স্নিকার্স। পায়ের মাপ অনুযায়ী সাইজ নির্বাচন করুন।",
+    "image": "https://images.pexels.com/photos/701877/pexels-photo-701877.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "👟",
+    "details": [
+      "ক্যাজুয়াল ডিজাইন",
+      "দৈনন্দিন ব্যবহারের জন্য",
+      "সাইজ চার্ট দেখে অর্ডার করুন"
+    ]
+  },
+  {
+    "id": 16,
+    "category": "ফ্যাশন",
+    "name": "সানগ্লাস",
+    "price": 350,
+    "description": "বাইরে চলাফেরার সময় ব্যবহারযোগ্য স্টাইলিশ সানগ্লাস। UV protection-এর নির্দিষ্ট মান জানতে পণ্যের লেবেল যাচাই করুন।",
+    "image": "https://images.pexels.com/photos/1152077/pexels-photo-1152077.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🕶️",
+    "details": [
+      "হালকা ফ্রেমের ডিজাইন",
+      "ক্যাজুয়াল ব্যবহারের জন্য",
+      "UV protection তথ্য মডেলভেদে আলাদা"
+    ]
+  },
+  {
+    "id": 17,
+    "category": "ফ্যাশন",
+    "name": "সিম্পল লেদারেট ওয়ালেট",
+    "price": 350,
+    "description": "কার্ড, নোট ও প্রয়োজনীয় কাগজপত্র গুছিয়ে রাখার জন্য স্লিম ওয়ালেট।",
+    "image": "https://images.pexels.com/photos/2905238/pexels-photo-2905238.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "👛",
+    "details": [
+      "কার্ড রাখার স্লট",
+      "নোট রাখার জায়গা",
+      "কমপ্যাক্ট ডিজাইন"
+    ]
+  },
+  {
+    "id": 18,
+    "category": "ফ্যাশন",
+    "name": "ডেইলি ইউজ ব্যাকপ্যাক",
+    "price": 850,
+    "description": "কলেজ, অফিস বা ছোটখাটো যাত্রায় প্রয়োজনীয় জিনিস বহনের জন্য ব্যবহারিক ব্যাকপ্যাক।",
+    "image": "https://images.pexels.com/photos/1124465/pexels-photo-1124465.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🎒",
+    "details": [
+      "দৈনন্দিন ব্যবহারের উপযোগী",
+      "একাধিক কম্পার্টমেন্ট থাকতে পারে",
+      "মাপ ও পকেটের বিবরণ দেখে নিন"
+    ]
+  },
+  {
+    "id": 19,
+    "category": "ফ্যাশন",
+    "name": "বেসবল ক্যাপ",
+    "price": 220,
+    "description": "রোদে বাইরে বের হওয়া বা ক্যাজুয়াল স্টাইলের জন্য সাধারণ বেসবল ক্যাপ।",
+    "image": "https://images.pexels.com/photos/6311392/pexels-photo-6311392.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧢",
+    "details": [
+      "ক্যাজুয়াল ডিজাইন",
+      "অ্যাডজাস্টেবল স্ট্র্যাপ মডেলভেদে",
+      "সহজে বহনযোগ্য"
+    ]
+  },
+  {
+    "id": 20,
+    "category": "ফ্যাশন",
+    "name": "কটন পাঞ্জাবি",
+    "price": 950,
+    "description": "ঈদ, পারিবারিক অনুষ্ঠান বা নিয়মিত পরার জন্য দেশি স্টাইলের কটন পাঞ্জাবি। অর্ডারের আগে বুক ও লম্বার মাপ মিলিয়ে নিন।",
+    "image": "https://images.pexels.com/photos/102129/pexels-photo-102129.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🥻",
+    "details": [
+      "কটন ফ্যাব্রিক ক্যাটাগরি",
+      "দেশি ও উৎসবের পোশাক",
+      "সাইজ ও রঙ স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 21,
+    "category": "ফ্যাশন",
+    "name": "প্রিন্টেড শাড়ি",
+    "price": 950,
+    "description": "দৈনন্দিন ব্যবহার বা ছোট অনুষ্ঠানে পরার জন্য আকর্ষণীয় প্রিন্টের শাড়ি। কাপড়ের ধরন ও ব্লাউজ পিসের তথ্য অর্ডারের আগে নিশ্চিত করুন।",
+    "image": "https://images.pexels.com/photos/45982/pexels-photo-45982.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🪷",
+    "details": [
+      "প্রিন্টেড ডিজাইন",
+      "দৈনন্দিন ও অনুষ্ঠান—দুই ব্যবহারে",
+      "কাপড়ের বিবরণ মডেলভেদে"
+    ]
+  },
+  {
+    "id": 22,
+    "category": "ফ্যাশন",
+    "name": "ডেইলি হ্যান্ডব্যাগ",
+    "price": 750,
+    "description": "কাজ, ক্লাস বা বাইরে যাওয়ার সময় প্রয়োজনীয় জিনিস গুছিয়ে বহনের জন্য হ্যান্ডব্যাগ।",
+    "image": "https://images.pexels.com/photos/298863/pexels-photo-298863.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "👜",
+    "details": [
+      "দৈনন্দিন ব্যবহারের উপযোগী",
+      "প্রয়োজনীয় জিনিস রাখার জায়গা",
+      "রঙ ও মাপ স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 23,
+    "category": "বাড়ি ও কিচেন",
+    "name": "ননস্টিক ফ্রাইপ্যান",
+    "price": 650,
+    "description": "ডিম, সবজি বা হালকা রান্নার জন্য ঘরের রান্নাঘরে ব্যবহারযোগ্য ননস্টিক ফ্রাইপ্যান। আবরণ ভালো রাখতে উপযুক্ত খুন্তি ব্যবহার করুন।",
+    "image": "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🍳",
+    "details": [
+      "ননস্টিক কোটিং",
+      "দৈনন্দিন রান্নার জন্য",
+      "ব্যবহারের নির্দেশনা মেনে পরিষ্কার করুন"
+    ]
+  },
+  {
+    "id": 24,
+    "category": "বাড়ি ও কিচেন",
+    "name": "ইলেকট্রিক কেটলি",
+    "price": 990,
+    "description": "চা, কফি বা ইনস্ট্যান্ট খাবারের জন্য দ্রুত পানি গরম করার ঘরোয়া কেটলি। ব্যবহারকালে পানির সর্বোচ্চ সীমা মেনে চলুন।",
+    "image": "https://images.pexels.com/photos/4108715/pexels-photo-4108715.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🫖",
+    "details": [
+      "পানি গরম করার জন্য",
+      "ঢাকনাসহ কেটলি ডিজাইন",
+      "ব্যবহারের আগে ভোল্টেজ ও ধারণক্ষমতা যাচাই করুন"
+    ]
+  },
+  {
+    "id": 25,
+    "category": "বাড়ি ও কিচেন",
+    "name": "সিরামিক মগ সেট",
+    "price": 450,
+    "description": "চা-কফি পরিবেশন বা অতিথি আপ্যায়নের জন্য সুন্দর সিরামিক মগ সেট।",
+    "image": "https://images.pexels.com/photos/4226896/pexels-photo-4226896.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "☕",
+    "details": [
+      "একাধিক মগের সেট",
+      "ঘর ও অফিসে ব্যবহারযোগ্য",
+      "সেটের পিস সংখ্যা মডেলভেদে"
+    ]
+  },
+  {
+    "id": 26,
+    "category": "বাড়ি ও কিচেন",
+    "name": "ইনডোর ডেকোর প্ল্যান্ট",
+    "price": 250,
+    "description": "ঘরের টেবিল বা জানালার পাশে সাজানোর জন্য ছোট ইনডোর প্ল্যান্ট। গাছের ধরন অনুযায়ী আলো ও পানির প্রয়োজন আলাদা হতে পারে।",
+    "image": "https://images.pexels.com/photos/4505166/pexels-photo-4505166.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🪴",
+    "details": [
+      "ঘর সাজানোর জন্য",
+      "টেবিল বা শেলফে রাখা যায়",
+      "গাছের ধরন স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 27,
+    "category": "বাড়ি ও কিচেন",
+    "name": "মিনিমাল ওয়াল ক্লক",
+    "price": 450,
+    "description": "বসার ঘর, শোবার ঘর বা অফিসের দেয়ালে সময় দেখার পাশাপাশি সাজসজ্জার জন্য ওয়াল ক্লক।",
+    "image": "https://images.pexels.com/photos/6208086/pexels-photo-6208086.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🕒",
+    "details": [
+      "দেয়ালে ঝোলানোর ডিজাইন",
+      "ঘর ও অফিসে ব্যবহারযোগ্য",
+      "ব্যাটারি অন্তর্ভুক্ত কি না যাচাই করুন"
+    ]
+  },
+  {
+    "id": 28,
+    "category": "বাড়ি ও কিচেন",
+    "name": "ডাবল বেডশিট সেট",
+    "price": 850,
+    "description": "শোবার ঘরের জন্য ডাবল বেডের বেডশিট সেট। অর্ডারের আগে মাপ, কাপড় ও সেটে কী কী থাকছে তা দেখে নিন।",
+    "image": "https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🛏️",
+    "details": [
+      "ডাবল বেডের জন্য",
+      "বিভিন্ন ডিজাইন থাকতে পারে",
+      "মাপ ও পিস সংখ্যা স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 29,
+    "category": "বাড়ি ও কিচেন",
+    "name": "ফুড স্টোরেজ কন্টেইনার সেট",
+    "price": 450,
+    "description": "রান্নাঘরে শুকনো খাবার, মসলা বা বাকি খাবার গুছিয়ে রাখার জন্য কন্টেইনার সেট।",
+    "image": "https://images.pexels.com/photos/3735218/pexels-photo-3735218.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🥡",
+    "details": [
+      "খাবার গুছিয়ে রাখার জন্য",
+      "একাধিক সাইজ থাকতে পারে",
+      "ঢাকনা ও ধারণক্ষমতা মডেলভেদে"
+    ]
+  },
+  {
+    "id": 30,
+    "category": "বাড়ি ও কিচেন",
+    "name": "পার্সোনাল মিনি ব্লেন্ডার",
+    "price": 1150,
+    "description": "স্মুদি বা ছোট পরিমাণের পানীয় তৈরির জন্য কমপ্যাক্ট ব্লেন্ডার। ব্যবহারের আগে মোটর ও জারের নির্দেশনা পড়ে নিন।",
+    "image": "https://images.pexels.com/photos/4397833/pexels-photo-4397833.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🥤",
+    "details": [
+      "ছোট পরিমাণ মিশ্রণের জন্য",
+      "কমপ্যাক্ট ডিজাইন",
+      "ধারণক্ষমতা ও wattage যাচাই করুন"
+    ]
+  },
+  {
+    "id": 31,
+    "category": "বাড়ি ও কিচেন",
+    "name": "কিচেন নাইফ সেট",
+    "price": 450,
+    "description": "রান্নাঘরের দৈনন্দিন কাটাকাটির কাজে কয়েক ধরনের ছুরির সেট। ব্যবহারের পর নিরাপদে সংরক্ষণ করুন।",
+    "image": "https://images.pexels.com/photos/4226896/pexels-photo-4226896.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🔪",
+    "details": [
+      "একাধিক ছুরি থাকতে পারে",
+      "রান্নাঘরের সাধারণ কাজে",
+      "সেটের পিস সংখ্যা যাচাই করুন"
+    ]
+  },
+  {
+    "id": 32,
+    "category": "বাড়ি ও কিচেন",
+    "name": "সুগন্ধি মোমবাতি",
+    "price": 250,
+    "description": "ঘরের পরিবেশে হালকা সুগন্ধ যোগ করতে ডেকোরেটিভ scented candle। জ্বালানোর সময় শিশু ও দাহ্য বস্তু থেকে দূরে রাখুন।",
+    "image": "https://images.pexels.com/photos/4207892/pexels-photo-4207892.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🕯️",
+    "details": [
+      "ডেকোরেটিভ ক্যান্ডেল",
+      "ঘরের ব্যবহারের জন্য",
+      "জ্বালানোর সময় নিরাপত্তা মেনে চলুন"
+    ]
+  },
+  {
+    "id": 33,
+    "category": "বাড়ি ও কিচেন",
+    "name": "মিনি রাইস কুকার",
+    "price": 1850,
+    "description": "ছোট পরিবার বা শিক্ষার্থীদের জন্য ভাত রান্নার ব্যবহারিক রাইস কুকার। ধারণক্ষমতা ও বিদ্যুৎ সংযোগের তথ্য দেখে নিন।",
+    "image": "https://images.pexels.com/photos/6996085/pexels-photo-6996085.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🍚",
+    "details": [
+      "ভাত রান্নার জন্য",
+      "কমপ্যাক্ট ডিজাইন",
+      "ধারণক্ষমতা ও wattage মডেলভেদে"
+    ]
+  },
+  {
+    "id": 34,
+    "category": "বিউটি",
+    "name": "জেন্টল ফেস ওয়াশ",
+    "price": 250,
+    "description": "দৈনন্দিন মুখ পরিষ্কারের জন্য ফেস ওয়াশ। নিজের ত্বকের ধরন ও উপাদানের তালিকা দেখে পণ্য বেছে নিন।",
+    "image": "https://images.pexels.com/photos/3738345/pexels-photo-3738345.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧴",
+    "details": [
+      "মুখ পরিষ্কারের জন্য",
+      "ত্বকের ধরন অনুযায়ী বেছে নিন",
+      "ব্যবহারের আগে উপাদান যাচাই করুন"
+    ]
+  },
+  {
+    "id": 35,
+    "category": "বিউটি",
+    "name": "ডেইলি সানস্ক্রিন",
+    "price": 450,
+    "description": "বাইরে যাওয়ার আগে ত্বকের যত্নের রুটিনে ব্যবহারযোগ্য সানস্ক্রিন। SPF ও PA rating প্যাকেজিং দেখে নিশ্চিত করুন।",
+    "image": "https://images.pexels.com/photos/5938242/pexels-photo-5938242.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "☀️",
+    "details": [
+      "দৈনন্দিন স্কিনকেয়ারে ব্যবহারযোগ্য",
+      "SPF তথ্য প্যাকেটে দেখুন",
+      "ত্বকে মানায় কি না পরীক্ষা করুন"
+    ]
+  },
+  {
+    "id": 36,
+    "category": "বিউটি",
+    "name": "ম্যাট লিপস্টিক",
+    "price": 250,
+    "description": "দৈনন্দিন বা অনুষ্ঠানের সাজে ব্যবহারযোগ্য ম্যাট ফিনিশ লিপস্টিক। পছন্দের শেড ও উপাদান দেখে নিন।",
+    "image": "https://images.pexels.com/photos/2533266/pexels-photo-2533266.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "💄",
+    "details": [
+      "ম্যাট ফিনিশ ক্যাটাগরি",
+      "বিভিন্ন শেড থাকতে পারে",
+      "শেড স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 37,
+    "category": "বিউটি",
+    "name": "বডি মিস্ট",
+    "price": 450,
+    "description": "গোসলের পর বা বাইরে যাওয়ার আগে হালকা সুগন্ধের জন্য বডি মিস্ট। সুগন্ধ ও স্থায়িত্ব পছন্দভেদে আলাদা হতে পারে।",
+    "image": "https://images.pexels.com/photos/965989/pexels-photo-965989.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🌸",
+    "details": [
+      "হালকা fragrance category",
+      "দৈনন্দিন ব্যবহারের জন্য",
+      "সুগন্ধের ধরন স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 38,
+    "category": "বিউটি",
+    "name": "কমপ্যাক্ট হেয়ার ড্রায়ার",
+    "price": 950,
+    "description": "চুল শুকানোর জন্য ঘরে ব্যবহারের কমপ্যাক্ট হেয়ার ড্রায়ার। ব্যবহারের আগে wattage ও heat setting দেখে নিন।",
+    "image": "https://images.pexels.com/photos/3738345/pexels-photo-3738345.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "💨",
+    "details": [
+      "চুল শুকানোর জন্য",
+      "কমপ্যাক্ট ডিজাইন",
+      "তাপমাত্রা ও wattage মডেলভেদে"
+    ]
+  },
+  {
+    "id": 39,
+    "category": "বিউটি",
+    "name": "নেইলপলিশ সেট",
+    "price": 250,
+    "description": "নিজের পছন্দমতো নখ সাজাতে কয়েকটি শেডের নেইলপলিশ সেট। শেডের সংখ্যা ও রঙ স্টক অনুযায়ী হতে পারে।",
+    "image": "https://images.pexels.com/photos/939836/pexels-photo-939836.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "💅",
+    "details": [
+      "একাধিক শেডের সেট",
+      "ঘরোয়া ব্যবহারের জন্য",
+      "শেড ও পিস সংখ্যা যাচাই করুন"
+    ]
+  },
+  {
+    "id": 40,
+    "category": "বিউটি",
+    "name": "শিট ফেস মাস্ক",
+    "price": 180,
+    "description": "স্কিনকেয়ার রুটিনে ব্যবহারযোগ্য sheet mask। ত্বকের ধরন ও উপাদান দেখে ব্যবহার করুন; অস্বস্তি হলে ব্যবহার বন্ধ করুন।",
+    "image": "https://images.pexels.com/photos/3764011/pexels-photo-3764011.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧖",
+    "details": [
+      "একবার ব্যবহারযোগ্য মাস্ক",
+      "স্কিনকেয়ার রুটিনে ব্যবহারযোগ্য",
+      "উপাদান ও মেয়াদ যাচাই করুন"
+    ]
+  },
+  {
+    "id": 41,
+    "category": "বিউটি",
+    "name": "অ্যালোভেরা জেল",
+    "price": 220,
+    "description": "ত্বক বা চুলের যত্নে ব্যবহারযোগ্য অ্যালোভেরা জেল। প্যাকেটের উপাদান ও ব্যবহারের নির্দেশনা দেখে নিন।",
+    "image": "https://images.pexels.com/photos/4202325/pexels-photo-4202325.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🌿",
+    "details": [
+      "স্কিন ও হেয়ার কেয়ারে ব্যবহারযোগ্য",
+      "জেল ফর্ম",
+      "উপাদান ও মেয়াদ যাচাই করুন"
+    ]
+  },
+  {
+    "id": 42,
+    "category": "বিউটি",
+    "name": "নারকেল হেয়ার অয়েল",
+    "price": 180,
+    "description": "চুলের পরিচর্যার রুটিনে ব্যবহারযোগ্য নারকেল তেল। প্যাকেটের উপাদান, পরিমাণ ও মেয়াদ যাচাই করুন।",
+    "image": "https://images.pexels.com/photos/4041392/pexels-photo-4041392.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🥥",
+    "details": [
+      "চুলের যত্নে ব্যবহারযোগ্য",
+      "সহজে ব্যবহার করা যায়",
+      "পরিমাণ ও মেয়াদ প্যাকেটে দেখুন"
+    ]
+  },
+  {
+    "id": 43,
+    "category": "বিউটি",
+    "name": "হেয়ার ব্রাশ ও চিরুনি সেট",
+    "price": 150,
+    "description": "প্রতিদিন চুল আঁচড়ানো ও গুছিয়ে রাখার জন্য ব্রাশ-চিরুনির ব্যবহারিক সেট।",
+    "image": "https://images.pexels.com/photos/3738345/pexels-photo-3738345.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🪮",
+    "details": [
+      "ব্রাশ ও চিরুনি",
+      "দৈনন্দিন ব্যবহারের জন্য",
+      "সেটের আইটেম মডেলভেদে"
+    ]
+  },
+  {
+    "id": 44,
+    "category": "বিউটি",
+    "name": "হেয়ার ক্লিপ ও স্ক্রাঞ্চি সেট",
+    "price": 120,
+    "description": "চুল বাঁধা ও সাজানোর জন্য কয়েক ধরনের ক্লিপ ও স্ক্রাঞ্চির বাজেট সেট।",
+    "image": "https://images.pexels.com/photos/5938242/pexels-photo-5938242.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🎀",
+    "details": [
+      "দৈনন্দিন হেয়ার অ্যাকসেসরি",
+      "একাধিক ডিজাইন থাকতে পারে",
+      "রঙ ও পিস সংখ্যা স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 45,
+    "category": "খেলনা ও গিফট",
+    "name": "বিল্ডিং ব্লক সেট",
+    "price": 650,
+    "description": "শিশুদের সৃজনশীলভাবে খেলতে ও বিভিন্ন আকৃতি তৈরি করতে সহায়ক building block set। বয়স-উপযোগিতা দেখে কিনুন।",
+    "image": "https://images.pexels.com/photos/3661355/pexels-photo-3661355.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧱",
+    "details": [
+      "ব্লক দিয়ে বিভিন্ন আকৃতি তৈরি",
+      "সৃজনশীল খেলায় সহায়ক",
+      "ছোট অংশ থাকলে বয়সের সতর্কতা মানুন"
+    ]
+  },
+  {
+    "id": 46,
+    "category": "খেলনা ও গিফট",
+    "name": "সফট টেডি বিয়ার",
+    "price": 450,
+    "description": "জন্মদিন বা ছোট উপহার হিসেবে দেওয়ার জন্য নরম plush teddy bear। আকার ও কাপড়ের বিবরণ দেখে নিন।",
+    "image": "https://images.pexels.com/photos/3661355/pexels-photo-3661355.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧸",
+    "details": [
+      "সফট plush খেলনা",
+      "উপহার হিসেবে মানানসই",
+      "সাইজ স্টক অনুযায়ী"
+    ]
+  },
+  {
+    "id": 47,
+    "category": "খেলনা ও গিফট",
+    "name": "রিমোট কন্ট্রোল কার",
+    "price": 850,
+    "description": "শিশুদের খেলাধুলার জন্য রিমোট কন্ট্রোল কার। ব্যাটারি অন্তর্ভুক্ত কি না এবং বয়স-উপযোগিতা দেখে নিন।",
+    "image": "https://images.pexels.com/photos/163743/pexels-photo-163743.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🚗",
+    "details": [
+      "রিমোট কন্ট্রোল চালিত",
+      "ইনডোর খেলায় উপযোগী",
+      "ব্যাটারি ও সাইজ মডেলভেদে"
+    ]
+  },
+  {
+    "id": 48,
+    "category": "খেলনা ও গিফট",
+    "name": "ফ্যামিলি বোর্ড গেম",
+    "price": 450,
+    "description": "পরিবার বা বন্ধুদের সঙ্গে সময় কাটানোর জন্য সহজ বোর্ড গেম। খেলার নিয়ম ও খেলোয়াড় সংখ্যা প্যাকেটে দেখে নিন।",
+    "image": "https://images.pexels.com/photos/776654/pexels-photo-776654.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🎲",
+    "details": [
+      "গ্রুপে খেলার জন্য",
+      "পরিবার ও বন্ধুদের সঙ্গে",
+      "খেলোয়াড় সংখ্যা মডেলভেদে"
+    ]
+  },
+  {
+    "id": 49,
+    "category": "খেলনা ও গিফট",
+    "name": "জিগস পাজল সেট",
+    "price": 250,
+    "description": "অবসর সময়ে ধৈর্য ও সমস্যা সমাধানের অনুশীলনের জন্য পাজল সেট। টুকরার সংখ্যা ও বয়স-উপযোগিতা দেখে নিন।",
+    "image": "https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧩",
+    "details": [
+      "জিগস পাজল",
+      "অবসর সময়ের খেলা",
+      "পিস সংখ্যা ও বয়স প্যাকেটে দেখুন"
+    ]
+  },
+  {
+    "id": 50,
+    "category": "খেলনা ও গিফট",
+    "name": "কিডস ড্রয়িং কিট",
+    "price": 350,
+    "description": "শিশুদের আঁকা ও রঙ করার জন্য পেন্সিল, রং বা প্রয়োজনীয় সামগ্রীর ড্রয়িং কিট।",
+    "image": "https://images.pexels.com/photos/8613089/pexels-photo-8613089.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🎨",
+    "details": [
+      "আঁকা ও রঙ করার সামগ্রী",
+      "সৃজনশীল কাজে সহায়ক",
+      "কিটের আইটেম সংখ্যা যাচাই করুন"
+    ]
+  },
+  {
+    "id": 51,
+    "category": "খেলনা ও গিফট",
+    "name": "গিফট বক্স সেট",
+    "price": 350,
+    "description": "জন্মদিন বা ছোট অনুষ্ঠানে উপহার সাজিয়ে দেওয়ার জন্য gift box set।",
+    "image": "https://images.pexels.com/photos/4523/pexels-photo-4523.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🎁",
+    "details": [
+      "উপহার প্যাকেজিংয়ের জন্য",
+      "বিভিন্ন ডিজাইন থাকতে পারে",
+      "সাইজ ও ভেতরের সামগ্রী মডেলভেদে"
+    ]
+  },
+  {
+    "id": 52,
+    "category": "খেলনা ও গিফট",
+    "name": "কিডস সাইকেল",
+    "price": 3500,
+    "description": "শিশুদের সাইকেল চালানো শেখা ও বাইরে খেলাধুলার জন্য। কেনার আগে শিশুর উচ্চতা, চাকার মাপ ও ব্রেক দেখে নিন।",
+    "image": "https://images.pexels.com/photos/163743/pexels-photo-163743.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🚲",
+    "details": [
+      "শিশুদের ব্যবহারের জন্য",
+      "চাকার মাপ বয়স/উচ্চতা অনুযায়ী",
+      "সেফটি ও অ্যাসেম্বলি যাচাই করুন"
+    ]
+  },
+  {
+    "id": 53,
+    "category": "খেলনা ও গিফট",
+    "name": "ব্যাডমিন্টন র‍্যাকেট সেট",
+    "price": 550,
+    "description": "বন্ধু বা পরিবারের সঙ্গে অবসর সময়ে ব্যাডমিন্টন খেলার জন্য বাজেট র‍্যাকেট সেট।",
+    "image": "https://images.pexels.com/photos/163209/pexels-photo-163209.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🏸",
+    "details": [
+      "র‍্যাকেট সেট",
+      "শখের খেলাধুলার জন্য",
+      "কভার ও শাটল অন্তর্ভুক্ত কি না দেখুন"
+    ]
+  },
+  {
+    "id": 54,
+    "category": "খেলনা ও গিফট",
+    "name": "ফুটবল",
+    "price": 450,
+    "description": "স্কুল, মাঠ বা অবসর সময়ে বন্ধুদের সঙ্গে খেলার জন্য সাধারণ ফুটবল। কেনার আগে সাইজ ও উপাদান দেখে নিন।",
+    "image": "https://images.pexels.com/photos/47730/pexels-photo-47730.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "⚽",
+    "details": [
+      "দৈনন্দিন খেলাধুলার জন্য",
+      "বিভিন্ন সাইজ থাকতে পারে",
+      "সাইজ ও পাম্প আলাদা কি না যাচাই করুন"
+    ]
+  },
+  {
+    "id": 55,
+    "category": "খেলনা ও গিফট",
+    "name": "রুবিকস কিউব",
+    "price": 120,
+    "description": "সময় কাটানো ও প্যাটার্ন মেলানোর অনুশীলনের জন্য ক্লাসিক Rubik’s Cube।",
+    "image": "https://images.pexels.com/photos/163064/pexels-photo-163064.jpeg?auto=compress&cs=tinysrgb&w=900",
+    "emoji": "🧊",
+    "details": [
+      "ক্লাসিক 3×3 পাজল",
+      "সহজে বহনযোগ্য",
+      "শুরুর ও নিয়মিত খেলোয়াড়দের জন্য"
+    ]
+  }
+]

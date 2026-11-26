@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e60000"><meta name="description" content="ঝুলি — অনলাইন শপ। পছন্দের পণ্য ঘরে বসেই অর্ডার করুন।">
+<title>ঝুলি — অনলাইন শপ</title>
+<link rel="icon" href="assets/logo.jpeg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar"><div class="bar wrap"><a class="brand" href="index.html"><span>ঝুলি</span></a><label class="searchbox"><input id="search" type="search" placeholder="পণ্য খুঁজুন…" aria-label="পণ্য খুঁজুন"></label><button class="cartbtn" id="openCart">🛒 <span>কার্ট</span><b id="cartCount">০</b></button></div></header>
+<section class="hero"><img src="assets/logo.jpeg" alt="ঝুলি"><p>সেরা দামে সেরা পণ্য, সবকিছু এক ঠিকানায় </p></section>
+<main id="shop" class="wrap shop"><div class="section-head"><div><span class="eyebrow red">আমাদের কালেকশন</span><h2>জনপ্রিয় পণ্য</h2></div><span id="resultCount" class="result-count"></span></div><nav class="categories" id="categories" aria-label="পণ্যের ক্যাটাগরি"></nav><section class="product-grid" id="productGrid" aria-live="polite"></section></main>
+<footer><div class="wrap foot"><a class="brand footbrand" href="index.html"><img src="assets/logo.jpeg" alt=""><span>ঝুলি</span></a><p>আপনার পছন্দের কেনাকাটা এখন আরও সহজ।</p><small>© <span id="year"></span> ঝুলি। সর্বস্বত্ব সংরক্ষিত।</small></div></footer>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="drawer" aria-label="শপিং কার্ট"><div class="drawer-head"><div><h2 id="drawerTitle">শপিং কার্ট</h2></div><button class="icon-btn" id="closeCart" aria-label="বন্ধ করুন">×</button></div><div class="drawer-body" id="drawerBody"></div><div class="drawer-foot" id="drawerFoot"></div></aside>
+<div class="modal-backdrop" id="productBackdrop"><section class="product-modal" role="dialog" aria-modal="true" aria-label="পণ্যের বিবরণ"><button class="icon-btn modal-close" id="closeProduct" aria-label="বন্ধ করুন">×</button><div id="productDetail"></div></section></div>
+<script src="js/app.js" defer></script>
+</body></html>
